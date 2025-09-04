@@ -1,0 +1,38 @@
+.welcome-banner {
+  padding: 50px;
+  text-align: center;
+  border-bottom: 5px solid #ff9900;
+
+  h1 {
+    color: rgb(229, 10, 32);
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: black;
+    font-size: 130%;
+    margin-bottom: 20px;
+  }
+
+  .why-choose {
+    text-align: left;
+    margin-top: 30px;
+
+    h2 {
+      color: black;
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+      li {
+        color:  rgb(255, 5, 118);
+        font-size: 130%;
+        margin-bottom: 8px;
+      }
+    }
+  }
+}
